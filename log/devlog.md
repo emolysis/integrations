@@ -2,6 +2,12 @@
 
 Newest entry first. Format: `standards/devlog.md` in emolysis/rules (private).
 
+## 2026-12-02 · docs: ROADMAP says what is true on 2026-12-02 (green)
+
+- Landed: `ROADMAP.md` assessment, current focus, gaps and done list brought up to date from what was read and run on 2026-12-02: five skills, 20 command ids, the Windows-only skip, the plugin icon warning, the explain skill without an Errors section, merged pull requests #1 to #4 as dated Done entries.
+- Numbers: 112 tests pass, 1 Windows-only skipped (repository 79, shim 33); 28 config files parse; `task gate` green, `claude plugin validate --strict` passes (one warning: no plugin icon).
+- Still open: the end-to-end check against a real `emo mcp`; the params of the commands without a spec; `emo` on the `PATH`, `@emolysis/mcp` and the GitHub Action are not yet available.
+
 ## 2026-11-10 · docs: the status says public beta; `emo` on the PATH is the open part (green)
 
 - Landed: `README.md`, `AGENTS.md` and `docs/development.md` say Emolysis is in public beta for macOS (D31, 2026-11-08) in place of "nothing is released" and "the CLI is not released". The app carries `emo` and `emo mcp`; the "not yet available" markers stay on `emo` on the PATH, `uv tool install emolysis`, `@emolysis/mcp` and the GitHub Action, so the test that checks every unreleased install command still holds. The README no longer says the server works without an account: an Emolysis account is required for every use, as the positioning says.
